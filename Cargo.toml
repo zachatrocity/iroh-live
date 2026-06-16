@@ -50,13 +50,13 @@ lto = "thin"
 iroh = { version = "0.98.0", default-features = false, features = ["metrics", "portmapper", "fast-apple-datapath", "tls-aws-lc-rs"] }
 iroh-gossip = "0.98.0"
 iroh-tickets = "0.5.0"
-iroh-smol-kv = { git = "https://github.com/n0-computer/iroh-smol-kv", branch = "iroh-098", default-features = false }
-hang = { git = "https://github.com/Frando/moq", branch = "deps/iroh-098" }
-moq-lite = { git = "https://github.com/Frando/moq", branch = "deps/iroh-098" }
-moq-mux = { git = "https://github.com/Frando/moq", branch = "deps/iroh-098" }
-moq-relay = { git = "https://github.com/Frando/moq", branch = "deps/iroh-098", default-features = false }
-moq-native = { git = "https://github.com/Frando/moq", branch = "deps/iroh-098", default-features = false }
-web-transport-iroh = { git = "https://github.com/moq-dev/web-transport", branch = "deps/iroh-098" }
+iroh-smol-kv = { git = "https://github.com/n0-computer/iroh-smol-kv", rev = "35811d095a8d9f82f66366b99f6880451bd6354f", default-features = false }
+hang = { git = "https://github.com/Frando/moq", rev = "ecf0dbd7efc02a6911be7f912d0fe445be625753" }
+moq-lite = { git = "https://github.com/Frando/moq", rev = "ecf0dbd7efc02a6911be7f912d0fe445be625753" }
+moq-mux = { git = "https://github.com/Frando/moq", rev = "ecf0dbd7efc02a6911be7f912d0fe445be625753" }
+moq-relay = { git = "https://github.com/Frando/moq", rev = "ecf0dbd7efc02a6911be7f912d0fe445be625753", default-features = false }
+moq-native = { git = "https://github.com/Frando/moq", rev = "ecf0dbd7efc02a6911be7f912d0fe445be625753", default-features = false }
+web-transport-iroh = { git = "https://github.com/moq-dev/web-transport", rev = "d5cd0558992e314cb57974d00875c2aa10b45910" }
 
 # In-repo crates
 iroh-live = { path = "iroh-live", default-features = false }
